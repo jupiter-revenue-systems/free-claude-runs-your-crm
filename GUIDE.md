@@ -158,7 +158,7 @@ Claude reads, tags, drafts and reports. You approve, send and merge.
 
 ## 3 ways forward
 
-**Do it yourself.** Read The One DM Ready to Buy next. It's free, and it shows you which conversation to answer first when there are too many. https://ekaistone.com/training
+**Do it yourself.** Read Stop Losing Buyers in Your DMs next. It's free, and it shows you which conversation to answer first when there are too many. https://ekaistone.com/training
 
 **With me.** A Strategy Session is $750 for 60 minutes with me, and we can use it to plan how AI runs your follow-up from first hello to paid. https://ekaistone.com/strategy-session
 

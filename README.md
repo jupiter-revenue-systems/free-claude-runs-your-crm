@@ -36,7 +36,7 @@ Coaches and agency owners whose CRM is a mess and where nobody follows up.
 ## Next
 
 - More free training: https://ekaistone.com/training
-- Your next free step is The One DM Ready to Buy, in the training library.
+- Your next free step is Stop Losing Buyers in Your DMs, in the training library.
 - Call application, confirm-or-cancel and after-call follow-up, the Booked Call System, $67: https://ekaistone.com/booked-call-system
 
 Free to use. (c) Jupiter Revenue Systems. Don't resell.
