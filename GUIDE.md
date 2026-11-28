@@ -160,7 +160,7 @@ Claude reads, tags, drafts and reports. You approve, send and merge.
 
 **Do it yourself.** Read The One DM Ready to Buy next. It's free, and it shows you which conversation to answer first when there are too many. https://ekaistone.com/training
 
-**With me.** A Strategy Call is $750 for 60 minutes with me, and we can use it to plan how AI runs your follow-up from first hello to paid. https://ekaistone.com/strategy-session
+**With me.** A Strategy Session is $750 for 60 minutes with me, and we can use it to plan how AI runs your follow-up from first hello to paid. https://ekaistone.com/strategy-session
 
 **Done for you.** The Instagram Sales Agent, from $1,499, is an agent that answers comments and DMs in your voice, qualifies, and books. https://ekaistone.com/ig-sales-agent
 
